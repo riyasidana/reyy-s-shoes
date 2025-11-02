@@ -1,0 +1,21 @@
+.button {
+    margin-left: 5px;
+    padding: 10px 20px;
+    border: 2px solid #096bd4;
+    border-radius: 5px;
+    margin-top: 20px;
+    background: transparent;
+    color: #323232;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s ease; 
+ }
+ 
+ .recommended {
+     margin-left: 15rem;
+     margin-top: 110px;
+ }
+ 
+ .button:hover {
+     background-color: #e0e0e0; 
+ }
